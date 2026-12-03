@@ -6,15 +6,13 @@ Purah 客户端会直接拉取本仓库根目录的 [`catalog.json`](./catalog.j
 
 ---
 
-## 官方主题列表
+## 官方示例主题
 
 | ID | 名称 | 风格简介 | 文件 |
 | :--- | :--- | :--- | :--- |
-| `obsidian-mono` | **Obsidian Mono** | 阳极氧化 CNC 金属单色风格与铣削凹槽质感 | [`themes/obsidian-mono.purahtheme`](./themes/obsidian-mono.purahtheme) |
-| `daylight-paper` | **Daylight Paper** | 暖色棉纸肌理、凸版按键与衬线排版 | [`themes/daylight-paper.purahtheme`](./themes/daylight-paper.purahtheme) |
-| `tactile-studio` | **Tactile Studio** | 哑光工业弹性体、柔和拟物浮雕与博朗点缀色 | [`themes/tactile-studio.purahtheme`](./themes/tactile-studio.purahtheme) |
+| `obsidian-mono` | **Obsidian Mono** *(官方示例)* | 阳极氧化 CNC 金属单色风格与铣削凹槽质感 | [`themes/obsidian-mono.purahtheme`](./themes/obsidian-mono.purahtheme) |
 
-*（Purah 主程序默认内置：**Liquid Native** 与 **Sheikah Slate**。）*
+*（Purah 主程序默认内置：**Liquid Native**、**Sheikah Slate**、**Daylight Paper** 与 **Tactile Studio**。）*
 
 ---
 

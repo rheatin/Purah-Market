@@ -6,15 +6,13 @@ Purah reads [`catalog.json`](./catalog.json) directly from this repository (with
 
 ---
 
-## Official Themes
+## Official Example Theme
 
 | ID | Name | Style | File |
 | :--- | :--- | :--- | :--- |
-| `obsidian-mono` | **Obsidian Mono** | Anodized CNC metal monochrome with milled tactile wells | [`themes/obsidian-mono.purahtheme`](./themes/obsidian-mono.purahtheme) |
-| `daylight-paper` | **Daylight Paper** | Warm cotton paper grain with letterpress controls and editorial serif type | [`themes/daylight-paper.purahtheme`](./themes/daylight-paper.purahtheme) |
-| `tactile-studio` | **Tactile Studio** | Molded matte industrial elastomer with soft neumorphic relief and Braun accents | [`themes/tactile-studio.purahtheme`](./themes/tactile-studio.purahtheme) |
+| `obsidian-mono` | **Obsidian Mono** *(Example)* | Anodized CNC metal monochrome with milled tactile wells | [`themes/obsidian-mono.purahtheme`](./themes/obsidian-mono.purahtheme) |
 
-*(Built into Purah by default: **Liquid Native** and **Sheikah Slate**.)*
+*(Built into Purah by default: **Liquid Native**, **Sheikah Slate**, **Daylight Paper**, and **Tactile Studio**.)*
 
 ---
 
