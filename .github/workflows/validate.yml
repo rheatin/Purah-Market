@@ -1,0 +1,14 @@
+name: Validate Catalog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate catalog.json and theme SHA-256 digests
+        run: python3 scripts/validate_catalog.py

@@ -1,0 +1,344 @@
+{
+  "author" : "Project Purah",
+  "borderStyle" : "neumorphicExtruded",
+  "dark" : {
+    "auroraEnabled" : false,
+    "auroraStrength" : 0,
+    "cardFillHex" : "#272C34",
+    "cardFillOpacity" : 1,
+    "controlElevatedFillHex" : "#2D333C",
+    "controlElevatedFillOpacity" : 1,
+    "controlFillHex" : "#242930",
+    "controlFillOpacity" : 1,
+    "dangerAccentHex" : "#FF6B6B",
+    "drawerFillHex" : "#20242A",
+    "drawerFillOpacity" : 0.99,
+    "glowEnabled" : false,
+    "glowStrength" : 0,
+    "hairlineBorderHex" : "#FFFFFF",
+    "hairlineBorderOpacity" : 0.08,
+    "podPalette" : {
+      "ai" : "#FF6B35",
+      "calendar" : "#60A5FA",
+      "clipboard" : "#2DD4BF",
+      "music" : "#FB923C",
+      "notes" : "#FBBF24",
+      "scripts" : "#F59E0B",
+      "shelf" : "#818CF8",
+      "terminal" : "#94A3B8",
+      "todo" : "#FB7185",
+      "vitals" : "#4ADE80"
+    },
+    "primaryAccentHex" : "#FF6B35",
+    "primaryInkHex" : "#ECEFF4",
+    "secondaryInkHex" : "#949DA8",
+    "shadowOpacity" : 0.46,
+    "shadowRadius" : 22,
+    "specularBorderHex" : "#FFFFFF",
+    "specularBorderOpacity" : 0.16,
+    "successAccentHex" : "#22C55E",
+    "surface0Hex" : "#181B20",
+    "surface1Hex" : "#20242A",
+    "surface2Hex" : "#272C34",
+    "surface3Hex" : "#171A1F",
+    "surface4Hex" : "#2D333C",
+    "terminal" : {
+      "ansi16Hex" : [
+        "#181B20",
+        "#EF4444",
+        "#4ADE80",
+        "#F59E0B",
+        "#60A5FA",
+        "#818CF8",
+        "#2DD4BF",
+        "#949DA8",
+        "#646E7A",
+        "#F87171",
+        "#6EE7B7",
+        "#FBBF24",
+        "#93C5FD",
+        "#A5B4FC",
+        "#5EEAD4",
+        "#ECEFF4"
+      ],
+      "caretHex" : "#FF6B35",
+      "foregroundHex" : "#ECEFF4",
+      "selectionHex" : "#FF6B3544"
+    },
+    "warningAccentHex" : "#F59E0B"
+  },
+  "geometry" : {
+    "borderWidth" : 0.6,
+    "cardRadius" : 10,
+    "controlRadius" : 8,
+    "drawerOuterRadius" : 14,
+    "drawerPadding" : 12,
+    "steppedOuterRadius" : 10
+  },
+  "id" : "tactile-studio",
+  "light" : {
+    "auroraEnabled" : false,
+    "auroraStrength" : 0,
+    "cardFillHex" : "#EBEEF4",
+    "cardFillOpacity" : 1,
+    "controlElevatedFillHex" : "#F2F5FA",
+    "controlElevatedFillOpacity" : 1,
+    "controlFillHex" : "#E4E8EE",
+    "controlFillOpacity" : 1,
+    "dangerAccentHex" : "#B01C1C",
+    "drawerFillHex" : "#E3E7EE",
+    "drawerFillOpacity" : 0.99,
+    "glowEnabled" : false,
+    "glowStrength" : 0,
+    "hairlineBorderHex" : "#FFFFFF",
+    "hairlineBorderOpacity" : 0.65,
+    "podPalette" : {
+      "ai" : "#FF581A",
+      "calendar" : "#2563EB",
+      "clipboard" : "#0D9488",
+      "music" : "#EA580C",
+      "notes" : "#CA8A04",
+      "scripts" : "#D97706",
+      "shelf" : "#4F46E5",
+      "terminal" : "#334155",
+      "todo" : "#E11D48",
+      "vitals" : "#16A34A"
+    },
+    "primaryAccentHex" : "#B83500",
+    "primaryInkHex" : "#1E232B",
+    "secondaryInkHex" : "#5C6470",
+    "shadowOpacity" : 0.16,
+    "shadowRadius" : 16,
+    "specularBorderHex" : "#FFFFFF",
+    "specularBorderOpacity" : 0.92,
+    "successAccentHex" : "#116932",
+    "surface0Hex" : "#EEF1F6",
+    "surface1Hex" : "#E3E7EE",
+    "surface2Hex" : "#EBEEF4",
+    "surface3Hex" : "#D3D8E2",
+    "surface4Hex" : "#F2F5FA",
+    "terminal" : {
+      "ansi16Hex" : [
+        "#1E232B",
+        "#DC2626",
+        "#15803D",
+        "#D97706",
+        "#2563EB",
+        "#4F46E5",
+        "#0D9488",
+        "#5C6470",
+        "#707884",
+        "#EF4444",
+        "#16A34A",
+        "#F59E0B",
+        "#3B82F6",
+        "#6366F1",
+        "#14B8A6",
+        "#1E232B"
+      ],
+      "caretHex" : "#FF581A",
+      "foregroundHex" : "#1E232B",
+      "selectionHex" : "#FF581A28"
+    },
+    "warningAccentHex" : "#8C4800"
+  },
+  "materialPreset" : "neumorphicSoft",
+  "name" : "Tactile Studio",
+  "physics" : {
+    "backdropMode" : "opaqueMatte",
+    "elevatedBottomShadowStrength" : 0.86,
+    "elevatedSpecularStrength" : 0.9,
+    "grainIntensity" : 0.36,
+    "grainKind" : "ceramicMatte",
+    "grainScale" : 1,
+    "railFinish" : "moldedSilicone",
+    "recessedInnerShadowStrength" : 0.9,
+    "topLightSheenStrength" : 0.5
+  },
+  "podAccentPolicy" : "perPod",
+  "schemaVersion" : 2,
+  "summary" : "Molded matte industrial elastomer with soft neumorphic relief and Braun accents.",
+  "surfaceSpec" : {
+    "backdropMode" : "opaqueMatte",
+    "buttonOuterShadows" : [
+      {
+        "colorRole" : "specularLight",
+        "opacity" : 0.48,
+        "radius" : 1.5,
+        "x" : -0.9,
+        "y" : -0.9
+      },
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.46,
+        "radius" : 1.8,
+        "x" : 1.1,
+        "y" : 1.4
+      }
+    ],
+    "buttonStrokes" : [
+      {
+        "colorRole" : "specularWhite",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "diagonalPillow",
+        "inset" : 0,
+        "primaryOpacity" : 0.72,
+        "secondaryOpacity" : 0.55,
+        "width" : 0.6
+      }
+    ],
+    "cardInnerShadows" : [
+      {
+        "colorRole" : "specularLight",
+        "opacity" : 0.62,
+        "radius" : 7,
+        "x" : 1,
+        "y" : 1
+      },
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.45,
+        "radius" : 7,
+        "x" : -1,
+        "y" : -1
+      }
+    ],
+    "cardOuterShadows" : [
+      {
+        "colorRole" : "specularLight",
+        "opacity" : 0.48,
+        "radius" : 1.5,
+        "x" : -0.9,
+        "y" : -0.9
+      },
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.46,
+        "radius" : 1.8,
+        "x" : 1.1,
+        "y" : 1.4
+      }
+    ],
+    "cardStrokes" : [
+      {
+        "colorRole" : "specularWhite",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "diagonalPillow",
+        "inset" : 0,
+        "primaryOpacity" : 0.72,
+        "secondaryOpacity" : 0.55,
+        "width" : 0.6
+      }
+    ],
+    "drawerOuterShadows" : [
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.34,
+        "radius" : 22,
+        "x" : 0,
+        "y" : 5
+      },
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.28,
+        "radius" : 3,
+        "x" : 0,
+        "y" : 1
+      }
+    ],
+    "drawerStrokes" : [
+      {
+        "colorRole" : "specularWhite",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "diagonalPillow",
+        "inset" : 0,
+        "primaryOpacity" : 0.82,
+        "secondaryOpacity" : 0.62,
+        "width" : 0.65
+      }
+    ],
+    "hudPillElevated" : false,
+    "kinematics" : {
+      "hoverBorderBoost" : 0.25,
+      "hoverScale" : 1,
+      "pressOffsetX" : 0,
+      "pressOffsetY" : 0.6,
+      "pressScale" : 0.965
+    },
+    "railBar" : {
+      "centerCreaseOpacity" : 0,
+      "innerPillowHighlightOpacity" : 0.4,
+      "leadingHighlightOpacity" : 0.36,
+      "tickInterval" : 0,
+      "tickOpacity" : 0,
+      "trailingShadowOpacity" : 0.28
+    },
+    "recessedFillStyle" : "tintedSameSurface",
+    "sheenSpecularCrispness" : 0.3,
+    "texture" : {
+      "blendMode" : "softLight",
+      "generator" : "uniformGaussian",
+      "intensity" : 0.36,
+      "scale" : 1
+    },
+    "topLightSheenStrength" : 0.5,
+    "wellInnerShadows" : [
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.68,
+        "radius" : 3.5,
+        "x" : 1.5,
+        "y" : 1.5
+      },
+      {
+        "colorRole" : "specularLight",
+        "opacity" : 0.66,
+        "radius" : 3,
+        "x" : -1.2,
+        "y" : -1.2
+      }
+    ],
+    "wellOuterShadows" : [
+
+    ],
+    "wellStrokes" : [
+      {
+        "colorRole" : "specularWhite",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "diagonalPillow",
+        "inset" : 0.4,
+        "primaryOpacity" : 0.55,
+        "secondaryOpacity" : 0.72,
+        "width" : 0.8
+      },
+      {
+        "colorRole" : "border",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "uniform",
+        "inset" : 0,
+        "primaryOpacity" : 0.75,
+        "secondaryOpacity" : 0.75,
+        "width" : 0.6
+      }
+    ]
+  },
+  "typography" : {
+    "labelTracking" : 0.6,
+    "monoFontFamily" : "SF Mono",
+    "titleTracking" : -0.1,
+    "uppercaseSectionLabels" : true
+  },
+  "typographyStyle" : "rounded",
+  "usesSystemSemanticPalette" : false,
+  "version" : "1.0.0"
+}

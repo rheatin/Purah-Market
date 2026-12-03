@@ -1,0 +1,368 @@
+{
+  "author" : "Project Purah",
+  "borderStyle" : "bevelTactile",
+  "dark" : {
+    "auroraEnabled" : false,
+    "auroraStrength" : 0,
+    "cardFillHex" : "#23201D",
+    "cardFillOpacity" : 0.96,
+    "controlElevatedFillHex" : "#332E28",
+    "controlElevatedFillOpacity" : 0.96,
+    "controlFillHex" : "#2B2723",
+    "controlFillOpacity" : 0.94,
+    "dangerAccentHex" : "#EE6B5D",
+    "drawerFillHex" : "#1B1916",
+    "drawerFillOpacity" : 0.98,
+    "glowEnabled" : false,
+    "glowStrength" : 0,
+    "hairlineBorderHex" : "#E8DCCE",
+    "hairlineBorderOpacity" : 0.14,
+    "podPalette" : {
+      "ai" : "#A57BC8",
+      "calendar" : "#75A0D6",
+      "clipboard" : "#62B0A3",
+      "music" : "#E87D52",
+      "notes" : "#D3A154",
+      "scripts" : "#D8A03D",
+      "shelf" : "#66A878",
+      "terminal" : "#D8A03D",
+      "todo" : "#EE6B5D",
+      "vitals" : "#55B88A"
+    },
+    "primaryAccentHex" : "#E87D52",
+    "primaryInkHex" : "#F2ECE3",
+    "secondaryInkHex" : "#B3AA9E",
+    "shadowOpacity" : 0.42,
+    "shadowRadius" : 24,
+    "specularBorderHex" : "#E8DCCE",
+    "specularBorderOpacity" : 0.18,
+    "successAccentHex" : "#55B88A",
+    "surface0Hex" : "#181614",
+    "surface1Hex" : "#1F1C18",
+    "surface2Hex" : "#23201D",
+    "surface3Hex" : "#2B2723",
+    "surface4Hex" : "#332E28",
+    "terminal" : {
+      "ansi16Hex" : [
+        "#181614",
+        "#E06A5B",
+        "#66A878",
+        "#D3A154",
+        "#75A0D6",
+        "#A57BC8",
+        "#62B0A3",
+        "#B3AA9E",
+        "#6E685F",
+        "#F08779",
+        "#7FBF90",
+        "#DDB268",
+        "#88B1E5",
+        "#BC8FDC",
+        "#76C4B8",
+        "#F2ECE3"
+      ],
+      "caretHex" : "#E87D52",
+      "foregroundHex" : "#F2ECE3",
+      "selectionHex" : "#E87D5244"
+    },
+    "warningAccentHex" : "#D8A03D"
+  },
+  "geometry" : {
+    "borderWidth" : 1,
+    "cardRadius" : 7,
+    "controlRadius" : 5,
+    "drawerOuterRadius" : 10,
+    "drawerPadding" : 12,
+    "steppedOuterRadius" : 7
+  },
+  "id" : "daylight-paper",
+  "light" : {
+    "auroraEnabled" : false,
+    "auroraStrength" : 0,
+    "cardFillHex" : "#F3EDE2",
+    "cardFillOpacity" : 0.98,
+    "controlElevatedFillHex" : "#FFFDF8",
+    "controlElevatedFillOpacity" : 0.99,
+    "controlFillHex" : "#EBE4D7",
+    "controlFillOpacity" : 0.96,
+    "dangerAccentHex" : "#8C261C",
+    "drawerFillHex" : "#FAF7F0",
+    "drawerFillOpacity" : 0.98,
+    "glowEnabled" : false,
+    "glowStrength" : 0,
+    "hairlineBorderHex" : "#48382B",
+    "hairlineBorderOpacity" : 0.22,
+    "podPalette" : {
+      "ai" : "#543D7B",
+      "calendar" : "#385C85",
+      "clipboard" : "#33605C",
+      "music" : "#A23B14",
+      "notes" : "#6B4A0B",
+      "scripts" : "#8A5B0A",
+      "shelf" : "#3C6B45",
+      "terminal" : "#8A5B0A",
+      "todo" : "#7C2C22",
+      "vitals" : "#1F6B4E"
+    },
+    "primaryAccentHex" : "#A23B14",
+    "primaryInkHex" : "#221D18",
+    "secondaryInkHex" : "#635A4F",
+    "shadowOpacity" : 0.12,
+    "shadowRadius" : 12,
+    "specularBorderHex" : "#FFFDF8",
+    "specularBorderOpacity" : 0.8,
+    "successAccentHex" : "#1F6B4E",
+    "surface0Hex" : "#F5F2EB",
+    "surface1Hex" : "#FAF7F0",
+    "surface2Hex" : "#EFE9DE",
+    "surface3Hex" : "#E6DFD2",
+    "surface4Hex" : "#DDD5C6",
+    "terminal" : {
+      "ansi16Hex" : [
+        "#221D18",
+        "#7C2C22",
+        "#3C6B45",
+        "#6B4A0B",
+        "#385C85",
+        "#543D7B",
+        "#33605C",
+        "#635A4F",
+        "#756B60",
+        "#99382C",
+        "#4B7F52",
+        "#7E5A12",
+        "#41688D",
+        "#624C8D",
+        "#437770",
+        "#221D18"
+      ],
+      "caretHex" : "#A23B14",
+      "foregroundHex" : "#221D18",
+      "selectionHex" : "#A23B1424"
+    },
+    "warningAccentHex" : "#8A5B0A"
+  },
+  "materialPreset" : "mattePaper",
+  "name" : "Daylight Paper",
+  "physics" : {
+    "backdropMode" : "opaqueMatte",
+    "elevatedBottomShadowStrength" : 0.62,
+    "elevatedSpecularStrength" : 0.8,
+    "grainIntensity" : 0.65,
+    "grainKind" : "cottonPaper",
+    "grainScale" : 1,
+    "railFinish" : "paperBookmark",
+    "recessedInnerShadowStrength" : 0.72,
+    "topLightSheenStrength" : 0.56
+  },
+  "podAccentPolicy" : "perPod",
+  "schemaVersion" : 2,
+  "summary" : "Warm cotton paper grain with letterpress controls and editorial serif type.",
+  "surfaceSpec" : {
+    "backdropMode" : "opaqueMatte",
+    "buttonOuterShadows" : [
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.24,
+        "radius" : 1.6,
+        "x" : 0,
+        "y" : 1
+      }
+    ],
+    "buttonStrokes" : [
+      {
+        "colorRole" : "specularWhite",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "topDownSpecular",
+        "inset" : 0.4,
+        "primaryOpacity" : 0.8,
+        "secondaryOpacity" : 0,
+        "width" : 0.95
+      },
+      {
+        "colorRole" : "border",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "uniform",
+        "inset" : 0,
+        "primaryOpacity" : 0.75,
+        "secondaryOpacity" : 0.75,
+        "width" : 1
+      }
+    ],
+    "cardInnerShadows" : [
+
+    ],
+    "cardOuterShadows" : [
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.24,
+        "radius" : 3,
+        "x" : 0,
+        "y" : 1.2
+      }
+    ],
+    "cardStrokes" : [
+      {
+        "colorRole" : "specularWhite",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "topDownSpecular",
+        "inset" : 0.5,
+        "primaryOpacity" : 0.8,
+        "secondaryOpacity" : 0,
+        "width" : 0.95
+      },
+      {
+        "colorRole" : "primaryInk",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "topBottomContact",
+        "inset" : -0.35,
+        "primaryOpacity" : 0,
+        "secondaryOpacity" : 0.36,
+        "width" : 1
+      },
+      {
+        "colorRole" : "border",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "uniform",
+        "inset" : 0,
+        "primaryOpacity" : 0.72,
+        "secondaryOpacity" : 0.72,
+        "width" : 1
+      }
+    ],
+    "drawerOuterShadows" : [
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.24,
+        "radius" : 20,
+        "x" : 0,
+        "y" : 6
+      },
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.28,
+        "radius" : 3,
+        "x" : 0,
+        "y" : 1
+      }
+    ],
+    "drawerStrokes" : [
+      {
+        "colorRole" : "specularWhite",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "topDownSpecular",
+        "inset" : 0.6,
+        "primaryOpacity" : 0.8,
+        "secondaryOpacity" : 0,
+        "width" : 1
+      },
+      {
+        "colorRole" : "primaryInk",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "topBottomContact",
+        "inset" : 0,
+        "primaryOpacity" : 0,
+        "secondaryOpacity" : 0.38,
+        "width" : 1
+      },
+      {
+        "colorRole" : "border",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "uniform",
+        "inset" : 0,
+        "primaryOpacity" : 1,
+        "secondaryOpacity" : 1,
+        "width" : 1
+      }
+    ],
+    "hudPillElevated" : false,
+    "kinematics" : {
+      "hoverBorderBoost" : 0.28,
+      "hoverScale" : 1,
+      "pressOffsetX" : 0,
+      "pressOffsetY" : 0.6,
+      "pressScale" : 0.965
+    },
+    "railBar" : {
+      "centerCreaseOpacity" : 0,
+      "innerPillowHighlightOpacity" : 0.08,
+      "leadingHighlightOpacity" : 0.42,
+      "tickInterval" : 0,
+      "tickOpacity" : 0,
+      "trailingShadowOpacity" : 0.18
+    },
+    "recessedFillStyle" : "darkenedCutout",
+    "sheenSpecularCrispness" : 0.35,
+    "texture" : {
+      "blendMode" : "multiply",
+      "generator" : "organicFiber",
+      "intensity" : 0.65,
+      "scale" : 1
+    },
+    "topLightSheenStrength" : 0.56,
+    "wellInnerShadows" : [
+      {
+        "colorRole" : "ambientDark",
+        "opacity" : 0.34,
+        "radius" : 3,
+        "x" : 0,
+        "y" : 1.5
+      }
+    ],
+    "wellOuterShadows" : [
+
+    ],
+    "wellStrokes" : [
+      {
+        "colorRole" : "specularWhite",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "topBottomContact",
+        "inset" : 0.4,
+        "primaryOpacity" : 0,
+        "secondaryOpacity" : 0.56,
+        "width" : 1
+      },
+      {
+        "colorRole" : "border",
+        "dashPattern" : [
+
+        ],
+        "gradientMode" : "uniform",
+        "inset" : 0,
+        "primaryOpacity" : 0.88,
+        "secondaryOpacity" : 0.88,
+        "width" : 1
+      }
+    ]
+  },
+  "typography" : {
+    "bodyFontFamily" : "New York",
+    "cjkFontFamily" : "Songti SC",
+    "displayFontFamily" : "New York",
+    "labelTracking" : 0.5,
+    "monoFontFamily" : "SF Mono",
+    "titleTracking" : 0.15,
+    "uppercaseSectionLabels" : false
+  },
+  "typographyStyle" : "serif",
+  "usesSystemSemanticPalette" : false,
+  "version" : "1.0.0"
+}
